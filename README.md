@@ -3,7 +3,7 @@
 [![CI](https://github.com/KanadeK/webhookwitness/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/webhookwitness/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/webhookwitness)](https://github.com/KanadeK/webhookwitness/releases/latest)
 [![Python 3.11-3.13](https://img.shields.io/badge/python-3.11--3.13-3776AB)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Prove that duplicate and out-of-order webhooks do not duplicate side effects
 or roll business state backward.**
